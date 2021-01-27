@@ -1,7 +1,3 @@
-# Design doc
-
----
-
 ## Definitions and acronyms
 
 - AWS: Amazon Web Services
