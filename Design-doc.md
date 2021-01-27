@@ -64,4 +64,4 @@ Also, we rely on the Auth Service to authenticate and check that the user who is
 
 ### Diagram
 
-![Diagram](https://www.notion.so/Design-doc-db074bdb712c4a629cfce3152f929bec#3f529e0e57084bd495b8a722902d96d8)
+![Diagram](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fe1ea4667-58d0-463e-ba56-372cb26c7638%2FDiagram.jpg?table=block&id=3f529e0e-5708-4bd4-95b8-a722902d96d8&width=1780&userId=&cache=v2)
