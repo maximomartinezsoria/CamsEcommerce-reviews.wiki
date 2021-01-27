@@ -32,7 +32,7 @@ Create a suitable system architecture which would provide a great experience tak
 
 ## Stakeholders
 
-Project owner: @Maximo Martinez Soria 
+Project owner: [@Maximo Martinez Soria](https://github.com/maximomartinezsoria)
 
 Open-source community: anyone interested in using this software for the purposes allowed by MIT License.
 
