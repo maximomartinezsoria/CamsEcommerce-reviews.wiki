@@ -1,5 +1,3 @@
-## CamsEcommerce reviews
-
 ## Status
 This project is currently in development.
 
