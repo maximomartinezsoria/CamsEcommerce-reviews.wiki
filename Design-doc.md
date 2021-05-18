@@ -7,7 +7,7 @@
 
 ## Abstract
 
-The company CamsEcommerce needs a system ****that ****allows photographers to write reviews about cameras. 
+The company CamsEcommerce needs a system that allows photographers to write reviews about cameras. 
 
 They need an API with the following requirements:
 
